@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local request history may contain URLs and response bodies from your own testing
+data/*.json
+
+# Secrets / local config (never commit these)
+.env
+.streamlit/secrets.toml
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
