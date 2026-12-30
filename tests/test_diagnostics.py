@@ -1,6 +1,6 @@
 import pytest
 
-from apiguard import diagnostics
+from backend import diagnostics
 from tests.conftest import make_result
 
 STATUS_CODES = [400, 401, 403, 404, 405, 408, 409, 415, 422, 429, 500, 502, 503, 504]

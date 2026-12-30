@@ -2,7 +2,7 @@
 import pytest
 from streamlit.testing.v1 import AppTest
 
-from ui import components as c
+from frontend import components as c
 from tests.conftest import make_result
 
 
@@ -45,8 +45,8 @@ SCRIPT = """
 import sys
 sys.path.insert(0, r"{root}")
 import json
-from ui import components as c
-from apiguard.models import RequestResult
+from frontend import components as c
+from backend.models import RequestResult
 c.show_result(RequestResult.from_dict(json.loads({data!r})), key="k")
 """
 

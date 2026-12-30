@@ -25,8 +25,8 @@ from urllib.parse import urlsplit
 import requests
 from requests.auth import HTTPBasicAuth
 
-from apiguard import security
-from apiguard.config import (
+from backend import security
+from backend.config import (
     BODY_METHODS,
     HTTP_METHODS,
     MAX_BODY_CHARS_DISPLAY,
@@ -34,7 +34,7 @@ from apiguard.config import (
     MIN_TIMEOUT_S,
     USER_AGENT,
 )
-from apiguard.models import RequestResult, RequestSpec
+from backend.models import RequestResult, RequestSpec
 
 _DNS_MARKERS = (
     "nameresolutionerror", "failed to resolve", "getaddrinfo failed", "name or service not known",

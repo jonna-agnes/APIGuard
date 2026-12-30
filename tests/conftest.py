@@ -5,7 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from apiguard.models import RequestResult  # noqa: E402
+from backend.models import RequestResult  # noqa: E402
 
 
 def make_result(**overrides) -> RequestResult:

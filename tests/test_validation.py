@@ -1,5 +1,5 @@
-from apiguard.http_client import validate_spec
-from apiguard.models import AuthConfig, RequestSpec
+from backend.http_client import validate_spec
+from backend.models import AuthConfig, RequestSpec
 
 
 def test_valid_spec_has_no_errors():

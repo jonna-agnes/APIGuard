@@ -9,7 +9,7 @@ import json
 from dataclasses import asdict, dataclass, field
 from typing import Any
 
-from apiguard.config import DEFAULT_TIMEOUT_S
+from backend.config import DEFAULT_TIMEOUT_S
 
 
 @dataclass

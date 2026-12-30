@@ -5,7 +5,7 @@ from datetime import datetime
 
 import pandas as pd
 
-from apiguard.models import RequestResult
+from backend.models import RequestResult
 
 
 def to_dataframe(records: list[RequestResult]) -> pd.DataFrame:

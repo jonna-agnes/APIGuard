@@ -1,0 +1,116 @@
+{
+  "400": {
+    "title": "Bad request",
+    "problem": "The API didn't accept the data you sent.",
+    "fixes": [
+      "Check the body for missing or misspelled fields",
+      "Make sure the JSON is valid",
+      "Read the error message in the response"
+    ]
+  },
+  "401": {
+    "title": "Not logged in",
+    "problem": "The API needs login details (a token or key), and they were missing or wrong.",
+    "fixes": [
+      "Add your token or API key in the Auth tab",
+      "Check the token is correct and not expired"
+    ]
+  },
+  "403": {
+    "title": "Access denied",
+    "problem": "You're logged in, but not allowed to do this.",
+    "fixes": [
+      "Check your account or key has permission for this",
+      "Ask the API owner for access"
+    ]
+  },
+  "404": {
+    "title": "Not found",
+    "problem": "Nothing exists at this URL.",
+    "fixes": [
+      "Check the URL for typos",
+      "Check the ID in the URL really exists",
+      "Compare the path with the API docs"
+    ]
+  },
+  "405": {
+    "title": "Wrong method",
+    "problem": "This URL doesn't support the method you used.",
+    "fixes": [
+      "Try a different method (for example GET instead of POST)",
+      "Check the API docs for which methods are allowed"
+    ]
+  },
+  "408": {
+    "title": "Request took too long",
+    "problem": "The server stopped waiting for your request.",
+    "fixes": [
+      "Try again",
+      "Check your internet connection"
+    ]
+  },
+  "409": {
+    "title": "Conflict",
+    "problem": "The request clashes with existing data (for example, it already exists).",
+    "fixes": [
+      "Check if the item already exists",
+      "Load the latest data and try again"
+    ]
+  },
+  "415": {
+    "title": "Wrong body format",
+    "problem": "The API doesn't accept the format of your body.",
+    "fixes": [
+      "Add the header Content-Type: application/json",
+      "Send the body as JSON"
+    ]
+  },
+  "422": {
+    "title": "Invalid data",
+    "problem": "The body is valid JSON, but some values are not allowed.",
+    "fixes": [
+      "Read the error message to see which field is wrong",
+      "Check the value types and allowed values in the API docs"
+    ]
+  },
+  "429": {
+    "title": "Too many requests",
+    "problem": "You sent too many requests in a short time.",
+    "fixes": [
+      "Wait a little and try again",
+      "Send requests more slowly"
+    ]
+  },
+  "500": {
+    "title": "Server error",
+    "problem": "Something broke on the API's server. It's not caused by your request.",
+    "fixes": [
+      "Try again in a few minutes",
+      "If it keeps happening, contact the API owner"
+    ]
+  },
+  "502": {
+    "title": "Bad gateway",
+    "problem": "A server in between couldn't get a proper answer from the API.",
+    "fixes": [
+      "Try again in a few minutes",
+      "Check the API's status page"
+    ]
+  },
+  "503": {
+    "title": "Service unavailable",
+    "problem": "The API is down or too busy right now.",
+    "fixes": [
+      "Wait and try again",
+      "Check the API's status page"
+    ]
+  },
+  "504": {
+    "title": "Gateway timeout",
+    "problem": "The API took too long to answer.",
+    "fixes": [
+      "Try again later",
+      "If it keeps happening, contact the API owner"
+    ]
+  }
+}

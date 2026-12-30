@@ -3,13 +3,14 @@ from __future__ import annotations
 
 import html
 import re
+from pathlib import Path
 
 import pandas as pd
 import streamlit as st
 
-from apiguard.diagnostics import diagnose
-from apiguard.models import RequestResult
-from ui.ai_panel import show_ai_panel
+from backend.diagnostics import diagnose
+from backend.models import RequestResult
+from frontend.ai_panel import show_ai_panel
 
 PREVIEW_LINES = 20  # long text responses show this many lines first
 MAX_SHOWN_CHARS = 20_000  # protect the browser from huge responses
@@ -25,35 +26,11 @@ KEY_HEADERS = {
     "x-ratelimit-reset": "When your request limit resets.",
 }
 
-CSS = """
-<style>
-.block-container {padding-top: 1.6rem; padding-bottom: 3rem; max-width: 1200px;}
-.ag-header h1 {font-size: 1.65rem; margin: 0 0 .15rem 0; padding: 0; color: #0F172A;}
-.ag-header p {color: #475569; margin: 0 0 1.1rem 0;}
-.ag-card {background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 14px 16px;}
-.ag-card-label {font-size: .8rem; color: #64748B; font-weight: 600;}
-.ag-card-value {font-size: 1.6rem; font-weight: 700; color: #0F172A;}
-.ag-badge {display: inline-block; padding: 2px 10px; border-radius: 999px; font-weight: 600; font-size: .85rem;}
-.ag-success {background: #DCFCE7; color: #166534;}
-.ag-warning {background: #FEF3C7; color: #92400E;}
-.ag-error {background: #FEE2E2; color: #991B1B;}
-.ag-statusline {display: flex; gap: 28px; align-items: center; padding: 10px 14px; background: #FFFFFF;
-                border: 1px solid #E2E8F0; border-radius: 10px; margin-bottom: .7rem;}
-.ag-statusline .k {color: #64748B; font-size: .78rem;}
-.ag-statusline .v {font-weight: 600; color: #0F172A;}
-.ag-box {border-radius: 10px; padding: 14px 18px; margin-bottom: .8rem; border: 1px solid;}
-.ag-box h3 {margin: 0 0 4px 0; font-size: 1.1rem;}
-.ag-box p, .ag-box li {margin: 0; font-size: .95rem;}
-.ag-box ul {margin: 6px 0 0 1.1rem; padding: 0;}
-.ag-box-success {background: #F0FDF4; border-color: #BBF7D0;} .ag-box-success h3 {color: #166534;}
-.ag-box-warning {background: #FFFBEB; border-color: #FDE68A;} .ag-box-warning h3 {color: #92400E;}
-.ag-box-error {background: #FEF2F2; border-color: #FECACA;} .ag-box-error h3 {color: #991B1B;}
-</style>
-"""
+CSS_FILE = Path(__file__).parent / "static" / "styles.css"
 
 
 def inject_css() -> None:
-    st.markdown(CSS, unsafe_allow_html=True)
+    st.markdown(f"<style>{CSS_FILE.read_text(encoding='utf-8')}</style>", unsafe_allow_html=True)
 
 
 def esc(value: object) -> str:

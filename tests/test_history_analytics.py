@@ -1,5 +1,5 @@
-from apiguard import analytics
-from apiguard.history import HistoryStore
+from backend import analytics
+from backend.history import HistoryStore
 from tests.conftest import make_result
 
 

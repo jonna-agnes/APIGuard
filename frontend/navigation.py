@@ -5,7 +5,7 @@ import streamlit as st
 
 
 def get_pages() -> list[st.Page]:
-    from ui import page_dashboard, page_history, page_tester
+    from frontend import page_dashboard, page_history, page_tester
 
     return [
         st.Page(page_tester.render, title="API Tester", icon=":material/send:", default=True),

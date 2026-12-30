@@ -16,9 +16,9 @@ def _page_script(name: str) -> str:
 import sys
 sys.path.insert(0, r"{ROOT}")
 import streamlit as st
-from ui.components import inject_css
-from ui.navigation import get_pages
-from ui import page_{name}
+from frontend.components import inject_css
+from frontend.navigation import get_pages
+from frontend import page_{name}
 st.navigation(get_pages())
 inject_css()
 page_{name}.render()

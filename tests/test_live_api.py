@@ -6,8 +6,8 @@ import uuid
 
 import pytest
 
-from apiguard.http_client import send_request
-from apiguard.models import AuthConfig, RequestSpec
+from backend.http_client import send_request
+from backend.models import AuthConfig, RequestSpec
 
 pytestmark = pytest.mark.live
 

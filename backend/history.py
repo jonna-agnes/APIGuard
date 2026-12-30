@@ -7,8 +7,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from apiguard.config import MAX_BODY_CHARS_STORED, MAX_HISTORY_RECORDS, history_file
-from apiguard.models import RequestResult
+from backend.config import MAX_BODY_CHARS_STORED, MAX_HISTORY_RECORDS, history_file
+from backend.models import RequestResult
 
 
 class HistoryStore:

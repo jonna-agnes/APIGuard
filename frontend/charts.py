@@ -4,7 +4,7 @@ from __future__ import annotations
 import pandas as pd
 import plotly.graph_objects as go
 
-from apiguard.config import COLOR_ERROR, COLOR_PRIMARY, COLOR_SUCCESS, COLOR_WARNING
+from backend.config import COLOR_ERROR, COLOR_PRIMARY, COLOR_SUCCESS, COLOR_WARNING
 
 COLORS = {"success": COLOR_SUCCESS, "client_error": COLOR_WARNING, "server_error": COLOR_ERROR}
 NO_RESPONSE_COLOR = "#7C3AED"

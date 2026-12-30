@@ -1,0 +1,19 @@
+{
+  "loopback": {
+    "title": "No server answered on this device",
+    "problem": "This address points to the device running APIGuard, but nothing answered on it.",
+    "fixes": [
+      "Check the server program is running",
+      "Check the port number is correct"
+    ]
+  },
+  "private": {
+    "title": "Server not reachable from here",
+    "problem": "This address isn't on the public internet, so it can only be reached from certain networks. No connection could be made to it from this device.",
+    "fixes": [
+      "Check this device has access to the network the server is on",
+      "Check the server is running and the address and port are correct",
+      "Ask the server's owner how it should be accessed"
+    ]
+  }
+}
