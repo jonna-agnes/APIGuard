@@ -3,10 +3,10 @@ from __future__ import annotations
 
 import streamlit as st
 
-from apiguard import ai_helper
-from apiguard.config import AI_DEFAULT_MODEL
-from apiguard.diagnostics import Diagnosis
-from apiguard.models import RequestResult
+from backend import ai_helper
+from backend.config import AI_DEFAULT_MODEL
+from backend.diagnostics import Diagnosis
+from backend.models import RequestResult
 
 
 def _secret(name: str) -> str:

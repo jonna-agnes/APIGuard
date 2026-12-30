@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import streamlit as st
 
-from apiguard.history import HistoryStore
+from backend.history import HistoryStore
 
 
 def get_store() -> HistoryStore:

@@ -4,8 +4,8 @@ import json
 import pytest
 import requests
 
-from apiguard import ai_helper, diagnostics
-from apiguard.config import AI_DEFAULT_MODEL, AI_MAX_BODY_CHARS
+from backend import ai_helper, diagnostics
+from backend.config import AI_DEFAULT_MODEL, AI_MAX_BODY_CHARS
 from tests.conftest import make_result
 
 

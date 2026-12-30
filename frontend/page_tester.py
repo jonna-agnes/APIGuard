@@ -4,11 +4,11 @@ from __future__ import annotations
 import pandas as pd
 import streamlit as st
 
-from apiguard.config import BODY_METHODS, HTTP_METHODS
-from apiguard.http_client import send_request, validate_spec
-from apiguard.models import AuthConfig, RequestSpec
-from ui import components as c
-from ui.state import get_store
+from backend.config import BODY_METHODS, HTTP_METHODS
+from backend.http_client import send_request, validate_spec
+from backend.models import AuthConfig, RequestSpec
+from frontend import components as c
+from frontend.state import get_store
 
 AUTH_OPTIONS = {"none": "None", "bearer": "Bearer token", "basic": "Username & password", "api_key": "API key"}
 

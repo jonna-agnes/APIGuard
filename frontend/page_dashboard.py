@@ -3,10 +3,10 @@ from __future__ import annotations
 
 import streamlit as st
 
-from apiguard import analytics
-from ui import charts
-from ui import components as c
-from ui.state import get_store
+from backend import analytics
+from frontend import charts
+from frontend import components as c
+from frontend.state import get_store
 
 
 def render() -> None:

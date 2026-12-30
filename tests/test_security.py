@@ -1,5 +1,5 @@
-from apiguard import security
-from apiguard.security import MASK
+from backend import security
+from backend.security import MASK
 
 
 def test_authorization_header_keeps_scheme_but_hides_token():

@@ -5,8 +5,8 @@ Run from the project folder:
 """
 import streamlit as st
 
-from ui.components import inject_css
-from ui.navigation import get_pages
+from frontend.components import inject_css
+from frontend.navigation import get_pages
 
 st.set_page_config(page_title="APIGuard", page_icon="assets/icon.svg", layout="wide")
 st.logo("assets/logo.svg", size="large", icon_image="assets/icon.svg")

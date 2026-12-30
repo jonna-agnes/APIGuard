@@ -1,0 +1,60 @@
+{
+  "timeout": {
+    "title": "No answer in time",
+    "problem": "The API didn't respond before the time limit.",
+    "fixes": [
+      "Try again",
+      "Check the URL is correct",
+      "The API may be slow or down"
+    ]
+  },
+  "dns": {
+    "title": "Address not found",
+    "problem": "This web address couldn't be found.",
+    "fixes": [
+      "Check the URL for typos",
+      "Check your internet connection"
+    ]
+  },
+  "connection": {
+    "title": "Couldn't connect",
+    "problem": "The server couldn't be reached.",
+    "fixes": [
+      "Check the URL and port number",
+      "Make sure the server is running",
+      "Check your internet or VPN"
+    ]
+  },
+  "ssl": {
+    "title": "Security certificate problem",
+    "problem": "The site's HTTPS certificate isn't trusted.",
+    "fixes": [
+      "Check you're using the right https:// address",
+      "For a local server, try http:// instead"
+    ]
+  },
+  "invalid_url": {
+    "title": "Invalid URL",
+    "problem": "The URL isn't valid, so nothing was sent.",
+    "fixes": [
+      "Make sure it starts with http:// or https://",
+      "Remove spaces or odd characters"
+    ]
+  },
+  "redirects": {
+    "title": "Redirect loop",
+    "problem": "The URL keeps redirecting to itself.",
+    "fixes": [
+      "Try the final URL directly",
+      "Check http vs https in the URL"
+    ]
+  },
+  "other": {
+    "title": "Request failed",
+    "problem": "Something went wrong while sending the request.",
+    "fixes": [
+      "Try again",
+      "Check the URL"
+    ]
+  }
+}
